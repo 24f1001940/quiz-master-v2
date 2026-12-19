@@ -11,3 +11,5 @@ frontend/dist/
 .vercel/
 .DS_Store
 Thumbs.db
+
+_nested_frontend_git_backup/
