@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.dat
+*.dir
+instance/
+exports/
+.env
+node_modules/
+frontend/dist/
+.vercel/
+.DS_Store
+Thumbs.db
